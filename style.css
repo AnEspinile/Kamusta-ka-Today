@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: Arial;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+}
+
+/* FULL SCREEN APP */
+.app {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+/* CAT IMAGE */
+#cat {
+  width: 200px;
+  border-radius: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* BUTTONS */
+.buttons button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.3);
+  color: white;
+  backdrop-filter: blur(10px);
+}
+
+/* FLOATING ANIMATION */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* FLOATING CATS */
+.floating-cats span {
+  position: absolute;
+  bottom: -50px;
+  font-size: 25px;
+  animation: rise 10s linear infinite;
+}
+
+.floating-cats span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.floating-cats span:nth-child(2) { left: 30%; animation-delay: 2s; }
+.floating-cats span:nth-child(3) { left: 60%; animation-delay: 4s; }
+.floating-cats span:nth-child(4) { left: 80%; animation-delay: 6s; }
+
+@keyframes rise {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-110vh); opacity: 0; }
+}
